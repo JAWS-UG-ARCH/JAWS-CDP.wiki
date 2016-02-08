@@ -1,5 +1,10 @@
 # Welcome to the AWS-CDP-Hybrid wiki!
 
+## ハイブリッドCDP 議論の流れ
+
+[[ハイブリッドCDPを作る(手順案)|cdp-issues-hybrid]]  
+
+
 ## AWSハイブリッドCDP議事録
 
 [[#0 2015/12/15|20151215]]  

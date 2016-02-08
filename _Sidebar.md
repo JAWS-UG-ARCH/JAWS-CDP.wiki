@@ -4,5 +4,5 @@
 　　[[#1 2016/01/05|20160105]]  
 　　[[#2 2016/02/08|20160208]]  
 [[議論のポイント|Point]]  
-[[cdp-issues-hybrid|ハイブリッドCDPを作る(手順案)]]  
+[[ハイブリッドCDPを作る(手順案)|cdp-issues-hybrid]]  
 [[CDPテンプレート案|AWSCDP:-_template]]  
